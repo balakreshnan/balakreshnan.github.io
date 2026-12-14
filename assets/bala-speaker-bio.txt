@@ -1,0 +1,23 @@
+Balamurugan (Bala) Balakreshnan
+Developer Relations at NVIDIA
+
+Short introduction
+
+Bala Balakreshnan works in Developer Relations at NVIDIA, helping cloud providers and enterprise teams build AI infrastructure. He is the co-author of three books on AI and machine learning. His public experiments explore how agents use tools, how tuning affects the cost of inference, and how computer vision can support factory inspections.
+
+Full biography
+
+Balamurugan Balakreshnan works in Developer Relations at NVIDIA. He helps hyperscale cloud providers and enterprise teams design AI factories for training, fine-tuning and inference. Over more than two decades in technology, he has worked on cloud architecture, industrial IoT, machine learning and developer education.
+
+His projects include teaching an agent to answer questions from cricket scorebooks, measuring GPU energy per answer, and testing vision models on a simulated vial inspection line. He publishes code, datasets and evaluation notes so developers can examine the results and run their own experiments.
+
+Bala co-authored Agentic AI with Microsoft Foundry, Azure OpenAI Cookbook and Azure Machine Learning Engineering. He has taught AI for Business at UW–Milwaukee and serves on advisory boards at UW–Milwaukee’s Connected Systems Institute and Purdue University.
+
+Selected talk topics
+
+- Designing AI factories for training and inference
+- Evaluating AI agents with verifiable answers
+- What computer vision misses on the factory floor
+
+Portfolio: https://balakreshnan.github.io/
+Speaking inquiries: https://www.linkedin.com/in/balamurugan-balakreshnan/

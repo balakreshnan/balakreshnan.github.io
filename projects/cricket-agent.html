@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training a cricket scorebook agent with NeMo RL | Bala Balakreshnan</title>
+  <meta name="description" content="On 600 T20 cricket tasks with four attempts each, Nemotron’s answer accuracy rose from 93.04% to 99.71%. GPU energy per correct answer fell from 67.58 to 26.16 mWh.">
+  <meta name="author" content="Balamurugan Balakreshnan">
+  <meta name="theme-color" content="#fafcff">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://balakreshnan.github.io/projects/cricket-agent.html">
+  <link rel="alternate" type="application/json" title="Benchmark data and methodology" href="cricket-agent.json">
+  <link rel="describedby" href="../llms.txt" type="text/plain">
+  <link rel="alternate" href="../feed.xml" type="application/rss+xml" title="Latest from Bala Balakreshnan">
+  <link rel="icon" type="image/svg+xml" href="../images/bala-mark.svg">
+  <link rel="stylesheet" href="../assets/css/portfolio.css">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Balamurugan Balakreshnan">
+  <meta property="og:title" content="Training a cricket scorebook agent with NeMo RL | Bala Balakreshnan">
+  <meta property="og:description" content="On 600 T20 cricket tasks with four attempts each, Nemotron’s answer accuracy rose from 93.04% to 99.71%. GPU energy per correct answer fell from 67.58 to 26.16 mWh.">
+  <meta property="og:url" content="https://balakreshnan.github.io/projects/cricket-agent.html">
+  <meta property="og:image" content="https://balakreshnan.github.io/images/share-cricket-agent.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="On 600 T20 cricket tasks, GPU energy per correct answer fell from 67.58 to 26.16 mWh after tuning Nemotron.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@bala_babal">
+  <meta name="twitter:title" content="Training a cricket scorebook agent with NeMo RL | Bala Balakreshnan">
+  <meta name="twitter:description" content="On 600 T20 cricket tasks with four attempts each, Nemotron’s answer accuracy rose from 93.04% to 99.71%. GPU energy per correct answer fell from 67.58 to 26.16 mWh.">
+  <meta name="twitter:image" content="https://balakreshnan.github.io/images/share-cricket-agent.jpg">
+  <meta name="twitter:image:alt" content="On 600 T20 cricket tasks, GPU energy per correct answer fell from 67.58 to 26.16 mWh after tuning Nemotron.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "image": "https://balakreshnan.github.io/images/share-cricket-agent.jpg",
+  "headline": "Training a cricket scorebook agent with NeMo RL",
+  "description": "On 600 T20 cricket tasks with four attempts each, Nemotron’s answer accuracy rose from 93.04% to 99.71%. GPU energy per correct answer fell from 67.58 to 26.16 mWh.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://balakreshnan.github.io/#bala",
+    "name": "Balamurugan Balakreshnan",
+    "url": "https://balakreshnan.github.io/"
+  },
+  "url": "https://balakreshnan.github.io/projects/cricket-agent.html",
+  "citation": [
+    "https://huggingface.co/Balab2021/Nemotron-3.5-Lightning-30B-A3B-Cricket-Agentic-NeMo-RL",
+    "https://huggingface.co/datasets/Balab2021/CricketData-T20-Agentic-ToolUse"
+  ],
+  "@id": "https://balakreshnan.github.io/projects/cricket-agent.html#article",
+  "mainEntityOfPage": "https://balakreshnan.github.io/projects/cricket-agent.html",
+  "about": "Nemotron 3.5 Lightning 30B",
+  "inLanguage": "en",
+  "hasPart": {
+    "@type": "Dataset",
+    "@id": "https://balakreshnan.github.io/projects/cricket-agent.html#results",
+    "name": "Training a cricket scorebook agent with NeMo RL — benchmark results",
+    "description": "On 600 T20 cricket tasks with four attempts each, Nemotron’s answer accuracy rose from 93.04% to 99.71%. GPU energy per correct answer fell from 67.58 to 26.16 mWh. One training run on held-out matches using the same question formats as training. Other domains were not evaluated.",
+    "creator": {
+      "@type": "Person",
+      "@id": "https://balakreshnan.github.io/#bala",
+      "name": "Balamurugan Balakreshnan",
+      "url": "https://balakreshnan.github.io/"
+    },
+    "url": "https://balakreshnan.github.io/projects/cricket-agent.html#results",
+    "isBasedOn": "https://huggingface.co/Balab2021/Nemotron-3.5-Lightning-30B-A3B-Cricket-Agentic-NeMo-RL",
+    "variableMeasured": [
+      "Answer accuracy",
+      "Tool calls per attempt",
+      "Output tokens per attempt",
+      "GPU energy per correct answer",
+      "Accuracy on projections",
+      "Accuracy on milestone questions"
+    ],
+    "distribution": {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://balakreshnan.github.io/projects/cricket-agent.json"
+    }
+  }
+}
+  </script>
+  <script defer src="../assets/js/portfolio.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><img src="../images/bala-mark.svg" width="36" height="36" alt="">Balamurugan Balakreshnan</a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="nav" aria-label="Main"><a href="../index.html#about">About</a><a href="../index.html#projects">AI Projects</a><a href="../index.html#research">Research</a><a href="../index.html#books">Books</a><a href="../index.html#speaking">Speaking</a><a href="../index.html#insights">Insights</a><a href="../index.html#contact">Connect</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap story">
+  <a class="back" href="../index.html#projects">← Featured projects</a>
+  <article>
+    <div class="label">Nemotron · NeMo RL</div>
+    <h1>Training a cricket scorebook agent with NeMo RL</h1>
+    <div class="credit">By <a rel="author" href="../index.html#about">Balamurugan Balakreshnan</a> · <a href="#results">Jump to results ↓</a></div>
+    <p class="lead">On 600 T20 cricket tasks with four attempts each, Nemotron’s answer accuracy rose from 93.04% to 99.71%. GPU energy per correct answer fell from 67.58 to 26.16 mWh.</p>
+    <div class="links"><a class="btn" href="https://huggingface.co/Balab2021/Nemotron-3.5-Lightning-30B-A3B-Cricket-Agentic-NeMo-RL" target="_blank" rel="noopener">Model and results <span aria-hidden="true">↗</span></a><a class="btn outline" href="https://huggingface.co/datasets/Balab2021/CricketData-T20-Agentic-ToolUse" target="_blank" rel="noopener">View dataset <span aria-hidden="true">↗</span></a></div>
+    <h2>What I tested</h2>
+    <p>How many runs per over does a team need to win? I removed the numbers from questions about real T20 matches. The agent had to find the match, read the right innings and use a calculator. Each answer could be checked against a known result.</p>
+    <section id="scorebook" class="demo">
+      <div class="label">Worked example · T20 cricket</div>
+      <h2>What run rate does England need?</h2>
+      <p>Against Bangladesh on October 27, 2021, England had scored 94 after 11 overs and one ball. They needed 125 to win with 53 balls left. Try changing the score or the remaining balls.</p>
+      <form id="chase">
+        <label>Runs scored <input type="number" inputmode="numeric" min="0" max="125" value="94" name="runs" required></label>
+        <label>Balls left <input type="number" inputmode="numeric" min="1" max="120" value="53" name="balls" required></label>
+        <button type="reset">Reset match</button>
+      </form>
+      <output id="rate" aria-live="polite">31 runs needed · 3.51 runs per over</output>
+      <small>Subtract the score from 125, multiply by six balls per over and divide by the balls left. This calculator reproduces the final step of the <a href="https://huggingface.co/datasets/Balab2021/CricketData-T20-Agentic-ToolUse#example" target="_blank" rel="noopener">dataset example ↗</a>.</small>
+    </section>
+    <h2>How I trained it</h2>
+    <p>I used NeMo RL to train a LoRA adapter for Nemotron 3.5 Lightning. The reward favored correct answers, with small costs for extra calls and long responses. I tested the base model and the adapted model on the same 600 tasks, drawn from matches outside training.</p>
+    <h2 id="results">Benchmark results</h2>
+    <table>
+      <caption>600 cricket tasks · 4 attempts per task</caption>
+      <thead><tr><th scope="col">Metric</th><th scope="col">Base</th><th scope="col">Tuned</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Answer accuracy</th><td>93.04%</td><td>99.71%</td></tr>
+        <tr><th scope="row">Tool calls per attempt</th><td>3.31</td><td>2.60</td></tr>
+        <tr><th scope="row">Output tokens per attempt</th><td>851</td><td>269</td></tr>
+        <tr><th scope="row">GPU energy per correct answer</th><td>67.58 mWh</td><td>26.16 mWh</td></tr>
+        <tr><th scope="row">Accuracy on projections</th><td>60.42%</td><td>99.58%</td></tr>
+        <tr><th scope="row">Accuracy on milestone questions</th><td>99.58%</td><td>98.75%</td></tr>
+      </tbody>
+    </table>
+    <div class="evidence">
+      <a href="cricket-agent.json" download>Download results (JSON) ↓</a>
+      <a href="https://huggingface.co/Balab2021/Nemotron-3.5-Lightning-30B-A3B-Cricket-Agentic-NeMo-RL" target="_blank" rel="noopener">Original evaluation ↗</a>
+    </div>
+    <h2>What changed</h2>
+    <p>The average number of tool calls fell from 3.31 to 2.60. Projection questions improved most, from 60.42% to 99.58% accuracy. Performance on the milestone questions slipped from 99.58% to 98.75%.</p>
+    <h2>Where the result applies</h2>
+    <p>This is one training run with four attempts per task. The questions use the same formats as training. The scores describe this benchmark and do not establish performance in other domains.</p>
+    <aside class="cite" aria-label="Cite this study">
+      <div class="label">Cite this study</div>
+      <p id="citation">Balakreshnan, Balamurugan. “Training a cricket scorebook agent with NeMo RL.” <a href="https://balakreshnan.github.io/projects/cricket-agent.html">https://balakreshnan.github.io/projects/cricket-agent.html</a></p>
+      <button id="copy-cite" type="button" hidden>Copy citation</button>
+      <span id="copy-status" role="status"></span>
+    </aside>
+  </article>
+  <a class="next" href="vial-inspection.html">Next project · Can a camera spot an overfilled vial? →</a>
+</main>
+<footer><div class="wrap"><div>© <span id="year">2026</span> Balamurugan Balakreshnan <span class="disclosure">I share my own work and opinions here.</span></div>
+  <nav aria-label="Footer"><a href="../experience.html">Experience</a><a href="../cv/index.html">CV</a><a href="../gallery.html">Gallery</a><a href="../feed.xml">RSS</a><a href="../llms.txt">Guide for AI agents</a><a href="#top">Back to top ↑</a></nav></div></footer>
+</body>
+</html>

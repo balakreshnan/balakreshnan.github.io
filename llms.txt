@@ -1,0 +1,27 @@
+# Balamurugan Balakreshnan
+
+> Balamurugan (Bala) Balakreshnan works in Developer Relations at NVIDIA. This is his personal portfolio of experiments in AI agents, model efficiency and manufacturing, with books, talks and public code.
+
+## Experiments
+
+- [Training a cricket scorebook agent with NeMo RL](https://balakreshnan.github.io/projects/cricket-agent.html): On 600 T20 cricket tasks with four attempts each, Nemotron’s answer accuracy rose from 93.04% to 99.71%. GPU energy per correct answer fell from 67.58 to 26.16 mWh. [Measurements, method and limits](https://balakreshnan.github.io/projects/cricket-agent.json)
+- [Inspecting a vial filling line with Cosmos 3 and TAO](https://balakreshnan.github.io/projects/vial-inspection.html): Across 300 synthetic inspection questions, Cosmos3-Nano scored 96.7% overall. Accuracy fell to 88.3% when the model had to list defects. Overfilled vials with clear liquid were especially difficult. [Measurements, method and limits](https://balakreshnan.github.io/projects/vial-inspection.json)
+- [Fine-tuning Qwen4 for shorter, more accurate answers](https://balakreshnan.github.io/projects/qwen-fine-tuning.html): On 600 cricket questions, Qwen4’s average output fell from 524 to 437 tokens per answer. Accuracy rose from 96.96% to 98.88%, while GPU energy per answer fell by 24.4%. [Measurements, method and limits](https://balakreshnan.github.io/projects/qwen-fine-tuning.json)
+
+## Profile and publications
+
+- [Portfolio](https://balakreshnan.github.io/): Biography, projects and verified profile links.
+- [Curriculum vitae](https://balakreshnan.github.io/cv/): Career, teaching, books and advisory roles.
+- [Research and publications](https://balakreshnan.github.io/#research): Inference survey, benchmarks and papers.
+- [Books](https://balakreshnan.github.io/#books): Three co-authored books and companion resources.
+- [Speaking](https://balakreshnan.github.io/#speaking): Topics, speaker biography, photographs and invitations.
+- [Latest work](https://balakreshnan.github.io/#insights): Writing, videos, podcast episodes, open models, datasets and repositories.
+- [RSS feed](https://balakreshnan.github.io/feed.xml): Public updates with dates and original links.
+
+## Optional
+
+- [Models and datasets](https://huggingface.co/Balab2021): Published adapters and evaluation datasets.
+- [GitHub](https://github.com/balakreshnan): Source code and experiment notes.
+- [Newsletter](https://balamuruganbalakreshnan.substack.com/): Essays on AI engineering and enterprise technology.
+- [Technical writing](https://balabala76.medium.com/): Tutorials and articles.
+- [LinkedIn](https://www.linkedin.com/in/balamurugan-balakreshnan/): Professional profile and contact.

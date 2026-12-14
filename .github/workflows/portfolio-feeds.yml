@@ -1,0 +1,38 @@
+name: Refresh portfolio feeds
+on:
+  schedule:
+    - cron: '23 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: portfolio-feeds
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh public posts, repositories, models and videos
+        run: python3 _tools/refresh.py
+      - name: Save changed entries
+        id: save
+        run: |
+          if git diff --quiet -- index.html feed.xml; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh portfolio feeds" -- index.html feed.xml
+          git push origin HEAD:master
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      # Commits made by GITHUB_TOKEN don't start branch-based Pages builds.
+      - name: Rebuild GitHub Pages
+        if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

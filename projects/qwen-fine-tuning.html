@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fine-tuning Qwen4 for shorter, more accurate answers | Bala Balakreshnan</title>
+  <meta name="description" content="On 600 cricket questions, Qwen4’s average output fell from 524 to 437 tokens per answer. Accuracy rose from 96.96% to 98.88%, while GPU energy per answer fell by 24.4%.">
+  <meta name="author" content="Balamurugan Balakreshnan">
+  <meta name="theme-color" content="#fafcff">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://balakreshnan.github.io/projects/qwen-fine-tuning.html">
+  <link rel="alternate" type="application/json" title="Benchmark data and methodology" href="qwen-fine-tuning.json">
+  <link rel="describedby" href="../llms.txt" type="text/plain">
+  <link rel="alternate" href="../feed.xml" type="application/rss+xml" title="Latest from Bala Balakreshnan">
+  <link rel="icon" type="image/svg+xml" href="../images/bala-mark.svg">
+  <link rel="stylesheet" href="../assets/css/portfolio.css">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Balamurugan Balakreshnan">
+  <meta property="og:title" content="Fine-tuning Qwen4 for shorter, more accurate answers | Bala Balakreshnan">
+  <meta property="og:description" content="On 600 cricket questions, Qwen4’s average output fell from 524 to 437 tokens per answer. Accuracy rose from 96.96% to 98.88%, while GPU energy per answer fell by 24.4%.">
+  <meta property="og:url" content="https://balakreshnan.github.io/projects/qwen-fine-tuning.html">
+  <meta property="og:image" content="https://balakreshnan.github.io/images/share-qwen-fine-tuning.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="On 600 T20 questions, fine-tuning Qwen4 reduced average output from 524 to 437 tokens per answer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@bala_babal">
+  <meta name="twitter:title" content="Fine-tuning Qwen4 for shorter, more accurate answers | Bala Balakreshnan">
+  <meta name="twitter:description" content="On 600 cricket questions, Qwen4’s average output fell from 524 to 437 tokens per answer. Accuracy rose from 96.96% to 98.88%, while GPU energy per answer fell by 24.4%.">
+  <meta name="twitter:image" content="https://balakreshnan.github.io/images/share-qwen-fine-tuning.jpg">
+  <meta name="twitter:image:alt" content="On 600 T20 questions, fine-tuning Qwen4 reduced average output from 524 to 437 tokens per answer.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "image": "https://balakreshnan.github.io/images/share-qwen-fine-tuning.jpg",
+  "headline": "Fine-tuning Qwen4 for shorter, more accurate answers",
+  "description": "On 600 cricket questions, Qwen4’s average output fell from 524 to 437 tokens per answer. Accuracy rose from 96.96% to 98.88%, while GPU energy per answer fell by 24.4%.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://balakreshnan.github.io/#bala",
+    "name": "Balamurugan Balakreshnan",
+    "url": "https://balakreshnan.github.io/"
+  },
+  "url": "https://balakreshnan.github.io/projects/qwen-fine-tuning.html",
+  "citation": [
+    "https://huggingface.co/Balab2021/Qwen4-35B-A3B-Cricket-Reasoning-Rhea-LoRA",
+    "https://github.com/balakreshnan/finetuningqwensweep"
+  ],
+  "@id": "https://balakreshnan.github.io/projects/qwen-fine-tuning.html#article",
+  "mainEntityOfPage": "https://balakreshnan.github.io/projects/qwen-fine-tuning.html",
+  "about": "Qwen4-35B-A3B",
+  "inLanguage": "en",
+  "hasPart": {
+    "@type": "Dataset",
+    "@id": "https://balakreshnan.github.io/projects/qwen-fine-tuning.html#results",
+    "name": "Fine-tuning Qwen4 for shorter, more accurate answers — benchmark results",
+    "description": "On 600 cricket questions, Qwen4’s average output fell from 524 to 437 tokens per answer. Accuracy rose from 96.96% to 98.88%, while GPU energy per answer fell by 24.4%. Inference energy covers GPUs only. Training, cooling and other system components are excluded. The prompt supplies the numbers, unlike the scorebook agent benchmark.",
+    "creator": {
+      "@type": "Person",
+      "@id": "https://balakreshnan.github.io/#bala",
+      "name": "Balamurugan Balakreshnan",
+      "url": "https://balakreshnan.github.io/"
+    },
+    "url": "https://balakreshnan.github.io/projects/qwen-fine-tuning.html#results",
+    "isBasedOn": "https://huggingface.co/Balab2021/Qwen4-35B-A3B-Cricket-Reasoning-Rhea-LoRA",
+    "variableMeasured": [
+      "Answer accuracy",
+      "Output tokens per answer",
+      "Benchmark duration",
+      "GPU energy per answer",
+      "Mean power per GPU"
+    ],
+    "distribution": {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://balakreshnan.github.io/projects/qwen-fine-tuning.json"
+    }
+  }
+}
+  </script>
+  <script defer src="../assets/js/portfolio.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><img src="../images/bala-mark.svg" width="36" height="36" alt="">Balamurugan Balakreshnan</a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="nav" aria-label="Main"><a href="../index.html#about">About</a><a href="../index.html#projects">AI Projects</a><a href="../index.html#research">Research</a><a href="../index.html#books">Books</a><a href="../index.html#speaking">Speaking</a><a href="../index.html#insights">Insights</a><a href="../index.html#contact">Connect</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap story">
+  <a class="back" href="../index.html#projects">← Featured projects</a>
+  <article>
+    <div class="label">Qwen4 · LoRA</div>
+    <h1>Fine-tuning Qwen4 for shorter, more accurate answers</h1>
+    <div class="credit">By <a rel="author" href="../index.html#about">Balamurugan Balakreshnan</a> · <a href="#results">Jump to results ↓</a></div>
+    <p class="lead">On 600 cricket questions, Qwen4’s average output fell from 524 to 437 tokens per answer. Accuracy rose from 96.96% to 98.88%, while GPU energy per answer fell by 24.4%.</p>
+    <div class="links"><a class="btn" href="https://huggingface.co/Balab2021/Qwen4-35B-A3B-Cricket-Reasoning-Rhea-LoRA" target="_blank" rel="noopener">Model and results <span aria-hidden="true">↗</span></a><a class="btn outline" href="https://github.com/balakreshnan/finetuningqwensweep" target="_blank" rel="noopener">Explore the code <span aria-hidden="true">↗</span></a></div>
+    <h2>Why test output length?</h2>
+    <p>A model can spend a lot of time and energy answering a short arithmetic question. I wanted to see whether a small adapter could improve accuracy and reduce the number of tokens needed to answer.</p>
+    <h2>Method</h2>
+    <p>I trained a rank-32 LoRA adapter on verified T20 cricket reasoning examples for one epoch. The same job measured Qwen4-35B-A3B before and after tuning, using 600 questions, four sampled answers per question and a 4,096-token output limit.</p>
+    <h2 id="results">Benchmark results</h2>
+    <table>
+      <caption>600 cricket questions · 4 answers per question</caption>
+      <thead><tr><th scope="col">Metric</th><th scope="col">Base</th><th scope="col">Tuned</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Answer accuracy</th><td>96.96%</td><td>98.88%</td></tr>
+        <tr><th scope="row">Output tokens per answer</th><td>524</td><td>437</td></tr>
+        <tr><th scope="row">Benchmark duration</th><td>499 s</td><td>328 s</td></tr>
+        <tr><th scope="row">GPU energy per answer</th><td>640.37 mWh</td><td>483.86 mWh</td></tr>
+        <tr><th scope="row">Mean power per GPU</th><td>693 W</td><td>797 W</td></tr>
+      </tbody>
+    </table>
+    <div class="evidence">
+      <a href="qwen-fine-tuning.json" download>Download results (JSON) ↓</a>
+      <a href="https://huggingface.co/Balab2021/Qwen4-35B-A3B-Cricket-Reasoning-Rhea-LoRA" target="_blank" rel="noopener">Original evaluation ↗</a>
+    </div>
+    <h2>What changed</h2>
+    <p>The model used 437 output tokens per answer on average, down from 524. The benchmark finished in 328 seconds instead of 499. Mean power per GPU rose, yet the shorter run reduced total GPU energy use.</p>
+    <h2>Limits</h2>
+    <p>Energy figures cover GPU use during evaluation. They exclude training, cooling and the rest of the system. The numbers apply to this cricket benchmark, which supplies the data in the question, unlike the tool-using agent experiment.</p>
+    <aside class="cite" aria-label="Cite this study">
+      <div class="label">Cite this study</div>
+      <p id="citation">Balakreshnan, Balamurugan. “Fine-tuning Qwen4 for shorter, more accurate answers.” <a href="https://balakreshnan.github.io/projects/qwen-fine-tuning.html">https://balakreshnan.github.io/projects/qwen-fine-tuning.html</a></p>
+      <button id="copy-cite" type="button" hidden>Copy citation</button>
+      <span id="copy-status" role="status"></span>
+    </aside>
+  </article>
+  <a class="next" href="cricket-agent.html">Next project · Can an agent read a cricket scorebook? →</a>
+</main>
+<footer><div class="wrap"><div>© <span id="year">2026</span> Balamurugan Balakreshnan <span class="disclosure">I share my own work and opinions here.</span></div>
+  <nav aria-label="Footer"><a href="../experience.html">Experience</a><a href="../cv/index.html">CV</a><a href="../gallery.html">Gallery</a><a href="../feed.xml">RSS</a><a href="../llms.txt">Guide for AI agents</a><a href="#top">Back to top ↑</a></nav></div></footer>
+</body>
+</html>

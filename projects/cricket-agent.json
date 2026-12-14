@@ -1,0 +1,56 @@
+{
+  "title": "Training a cricket scorebook agent with NeMo RL",
+  "author": "Balamurugan Balakreshnan",
+  "caseStudy": "https://balakreshnan.github.io/projects/cricket-agent.html",
+  "model": "Nemotron 3.5 Lightning 30B",
+  "question": "Can an agent read a cricket scorebook?",
+  "summary": "On 600 T20 cricket tasks with four attempts each, Nemotron’s answer accuracy rose from 93.04% to 99.71%. GPU energy per correct answer fell from 67.58 to 26.16 mWh.",
+  "method": "NeMo RL with a rank-32 LoRA adapter. The model must look up match statistics and calculate an exact numerical answer.",
+  "sample": {
+    "tasks": 600,
+    "attemptsPerTask": 4
+  },
+  "measurements": [
+    {
+      "metric": "Answer accuracy",
+      "unit": "%",
+      "base": 93.04,
+      "tuned": 99.71
+    },
+    {
+      "metric": "Tool calls per attempt",
+      "unit": "calls",
+      "base": 3.31,
+      "tuned": 2.6
+    },
+    {
+      "metric": "Output tokens per attempt",
+      "unit": "tokens",
+      "base": 851,
+      "tuned": 269
+    },
+    {
+      "metric": "GPU energy per correct answer",
+      "unit": "mWh",
+      "base": 67.58,
+      "tuned": 26.16
+    },
+    {
+      "metric": "Accuracy on projections",
+      "unit": "%",
+      "base": 60.42,
+      "tuned": 99.58
+    },
+    {
+      "metric": "Accuracy on milestone questions",
+      "unit": "%",
+      "base": 99.58,
+      "tuned": 98.75
+    }
+  ],
+  "limitations": "One training run on held-out matches using the same question formats as training. Other domains were not evaluated.",
+  "sources": [
+    "https://huggingface.co/Balab2021/Nemotron-3.5-Lightning-30B-A3B-Cricket-Agentic-NeMo-RL",
+    "https://huggingface.co/datasets/Balab2021/CricketData-T20-Agentic-ToolUse"
+  ]
+}

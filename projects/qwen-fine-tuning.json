@@ -1,0 +1,50 @@
+{
+  "title": "Fine-tuning Qwen4 for shorter, more accurate answers",
+  "author": "Balamurugan Balakreshnan",
+  "caseStudy": "https://balakreshnan.github.io/projects/qwen-fine-tuning.html",
+  "model": "Qwen4-35B-A3B",
+  "question": "Can a model reason with fewer tokens?",
+  "summary": "On 600 cricket questions, Qwen4’s average output fell from 524 to 437 tokens per answer. Accuracy rose from 96.96% to 98.88%, while GPU energy per answer fell by 24.4%.",
+  "method": "One epoch of rank-32 LoRA fine-tuning on T20 cricket arithmetic, with four sampled answers per question and a 4,096-token output limit.",
+  "sample": {
+    "questions": 600,
+    "attemptsPerQuestion": 4
+  },
+  "measurements": [
+    {
+      "metric": "Answer accuracy",
+      "unit": "%",
+      "base": 96.96,
+      "tuned": 98.88
+    },
+    {
+      "metric": "Output tokens per answer",
+      "unit": "tokens",
+      "base": 524,
+      "tuned": 437
+    },
+    {
+      "metric": "Benchmark duration",
+      "unit": "s",
+      "base": 499,
+      "tuned": 328
+    },
+    {
+      "metric": "GPU energy per answer",
+      "unit": "mWh",
+      "base": 640.37,
+      "tuned": 483.86
+    },
+    {
+      "metric": "Mean power per GPU",
+      "unit": "W",
+      "base": 693,
+      "tuned": 797
+    }
+  ],
+  "limitations": "Inference energy covers GPUs only. Training, cooling and other system components are excluded. The prompt supplies the numbers, unlike the scorebook agent benchmark.",
+  "sources": [
+    "https://huggingface.co/Balab2021/Qwen4-35B-A3B-Cricket-Reasoning-Rhea-LoRA",
+    "https://github.com/balakreshnan/finetuningqwensweep"
+  ]
+}

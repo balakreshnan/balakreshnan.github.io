@@ -1,0 +1,51 @@
+{
+  "title": "Inspecting a vial filling line with Cosmos 3 and TAO",
+  "author": "Balamurugan Balakreshnan",
+  "caseStudy": "https://balakreshnan.github.io/projects/vial-inspection.html",
+  "model": "Cosmos3-Nano",
+  "question": "Can a camera spot an overfilled vial?",
+  "summary": "Across 300 synthetic inspection questions, Cosmos3-Nano scored 96.7% overall. Accuracy fell to 88.3% when the model had to list defects. Overfilled vials with clear liquid were especially difficult.",
+  "method": "Five epochs of LoRA fine-tuning with TAO on synthetic vial inspection images. Each example includes the expected contents of the line.",
+  "sample": {
+    "questions": 300,
+    "taskTypes": 5,
+    "questionsPerType": 60
+  },
+  "measurements": [
+    {
+      "metric": "Overall accuracy",
+      "unit": "%",
+      "tuned": 96.7
+    },
+    {
+      "metric": "Contents",
+      "unit": "%",
+      "tuned": 100
+    },
+    {
+      "metric": "Count",
+      "unit": "%",
+      "tuned": 100
+    },
+    {
+      "metric": "Match to plan",
+      "unit": "%",
+      "tuned": 100
+    },
+    {
+      "metric": "List of deviations",
+      "unit": "%",
+      "tuned": 88.3
+    },
+    {
+      "metric": "Full inspection report",
+      "unit": "%",
+      "tuned": 95
+    }
+  ],
+  "limitations": "Synthetic validation images only. These results do not measure the performance of a deployed inspection system.",
+  "sources": [
+    "https://github.com/balakreshnan/cosmos3tao",
+    "https://github.com/balakreshnan/cosmos3tao/tree/main/docs"
+  ]
+}
