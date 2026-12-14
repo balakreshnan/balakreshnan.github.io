@@ -133,18 +133,22 @@ function setupGuide() {
 
   // Only use the author's curated text and local links as answer material.
   const topics = [
+    ['leadership', 'leadership lead programs philosophy strategy strategic governance investment advise executive risk approach caio chief officer cxo', 'I start with the business decision we want to improve. I work with executives and engineers to set a measure of success, assign responsibility for risks and prepare the team that will run the system. I previously served as Chief AI Officer for professional services and Chief Architect.'],
+    ['impact', 'led lead programs initiatives outcomes impact transformation business deals revenue sales value billion 1b enterprise public sector centers excellence retail store site practice', 'I’ve led hundreds of AI initiatives, helped establish AI centers of excellence and designed platforms for more than 10,000 retail sites. In professional services I influenced proposals worth over $1 billion in total. That figure describes the deals I helped shape and does not measure booked revenue.'],
     ['agent', 'cricket scorebook nemotron nemo rl tools agents tool calls tokens energy accuracy results benchmarks reinforcement learning', 'I trained a Nemotron agent to read cricket scores with tools. On 600 tasks with four attempts each, accuracy rose from 93.04% to 99.71%. The tuned model used 269 output tokens per attempt on average, down from 851. GPU energy per correct answer fell from 67.58 to 26.16 mWh.'],
     ['vision', 'manufacturing industrial inspection camera overfill vials vision plant factory defects cosmos tao accuracy benchmarks', 'My Cosmos 3 inspection experiment scored 96.7% across 300 questions about synthetic images. Clear liquid was a particular challenge when detecting overfilled vials.'],
     ['tune', 'cricket fine tuning qwen4 qwen lora gpu efficiency power energy benchmarks tokens inference', 'With Qwen4, I measured 16.6% fewer output tokens per answer and 24.4% less total GPU energy during one cricket benchmark. These measurements exclude training.'],
     ['books', 'author books written published cookbook azure foundry machine learning', 'I co-authored Agentic AI with Microsoft Foundry, Azure OpenAI Cookbook and Azure Machine Learning Engineering. The books section links to Packt and the cookbook’s sample code.'],
-    ['speaking', 'invite speaking speaker speak talks workshops keynote contact conference biography media kit headshot', 'I speak about AI factories, evaluating agents and computer vision for manufacturing. The speaking section has my bio, headshot and LinkedIn invitation link.'],
+    ['speaking', 'invite speaking speaker speak talks workshops keynote contact conference biography media kit headshot', 'I give keynotes and workshops on AI investment decisions, AI infrastructure and evaluation of agents and vision models. The speaking section has my bio, headshot and LinkedIn invitation link.'],
     ['research', 'research papers publications whitepapers benchmark', 'My research section covers how I evaluate tool use and measure GPU energy. It also links to papers on manufacturing and computer vision.'],
     ['insights', 'podcast youtube video videos watch blog posts articles subscribe substack medium newsletter github hugging face datasets models latest', 'Latest from Bala includes writing, videos, the Think Tank AI podcast, models, datasets and GitHub projects. Choose a channel for the latest public entries.'],
-    ['about', 'bala balakreshnan balamurugan who background experience career education nvidia advisory boards university awards credentials cv hyperscalers cloud', 'I work in Developer Relations at NVIDIA, helping cloud providers and engineering teams build AI infrastructure. My background includes enterprise architecture, industrial IoT, cloud computing and machine learning.'],
-  ].map(([id, terms, answer]) => {
-    const project = byId(id).querySelector('h3 a[href^="projects/"]');
+    ['boards', 'advisory boards university teaching teach education purdue milwaukee', 'I serve on industry advisory boards at UW–Milwaukee’s Connected Systems Institute and Purdue University. I designed and taught AI for Business at UW–Milwaukee.'],
+    ['about', 'bala balakreshnan balamurugan who background experience years career start started first job 1998 role nvidia awards credentials cv hyperscalers cloud current', 'I work in Developer Relations at NVIDIA, advising cloud providers on AI infrastructure. I previously served as Chief AI Officer for professional services and Chief Architect. I started as a software engineer in May 1998 and have 28+ years of experience in technology. I’ve co-authored three books.'],
+  ].filter(([id]) => byId(id)).map(([id, terms, answer]) => {
+    const section = byId(id);
+    const project = section.querySelector('h3 a[href^="projects/"]');
     return {terms: terms.split(' '), answer, href: project?.getAttribute('href') || '#' + id,
-      label: project?.textContent || byId(id).querySelector('h2').textContent};
+      label: project?.textContent || section.querySelector('h2, summary').textContent};
   });
 
   let request = 0;
@@ -170,7 +174,7 @@ function setupGuide() {
         (term.endsWith('s') && words.has(term.slice(0,-1)))), 0)
     })).filter(topic => topic.score).sort((a,b) => b.score - a.score).slice(0,3);
     const text = document.createElement('p');
-    text.textContent = matches[0]?.answer || 'I couldn’t find a matching topic. Try “cricket agent”, “GPU energy”, “books” or “speaking”.';
+    text.textContent = matches[0]?.answer || 'I couldn’t find a matching topic. Try “leadership”, “AI programs”, “benchmarks”, “books” or “speaking”.';
     output.replaceChildren(text);
     for (const match of matches) {
       const link = document.createElement('a');
@@ -179,6 +183,8 @@ function setupGuide() {
       output.append(link);
     }
     if (!matches.length || !window.LanguageModel) return;
+    // Keep role titles and deal figures in the author's own words.
+    if (['#leadership', '#impact', '#about', '#boards'].includes(matches[0].href)) return;
     // Use an installed browser model only. Never trigger a model download.
     const active = controller;
     const timeout = setTimeout(() => active.abort(), 10000);

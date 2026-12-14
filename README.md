@@ -40,7 +40,7 @@ I help shape the future of enterprise AI by working with hyperscale cloud provid
 
 As a member of NVIDIA's Developer Relations team, I serve as a trusted technical advisor, connecting product innovation with customer needs to enable the next generation of AI Factories, Agentic AI, Generative AI, and enterprise-scale AI solutions. Working across engineering, product management, solution architecture, and partner ecosystems, I help organizations move AI from experimentation to production at scale.
 
-With more than two decades of experience in enterprise architecture, cloud computing, AI, and developer platforms, I'm passionate about bridging business strategy with technical execution to help customers and partners unlock the full potential of accelerated computing and AI.
+I started as a software engineer in May 1998. My 28+ years in technology span enterprise architecture, cloud computing, AI and developer platforms. I help customers and partners turn business priorities into technical decisions about accelerated computing and AI.
 
 ## Key Contributions
 

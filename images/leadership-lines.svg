@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 800 560">
+  <defs>
+    <linearGradient id="ink">
+      <stop offset=".19" stop-color="#71b5ff" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#71b5ff" stop-opacity=".55"/>
+      <stop offset=".72" stop-color="#77ecda" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#77ecda" stop-opacity="0"/>
+    </linearGradient>
+    <path id="wave" d="M0 385C200 410 246 204 393 245S692 396 800 167"/>
+    <g id="lines">
+      <use href="#wave"/>
+      <use href="#wave" transform="translate(0 12) skewY(-1)"/>
+      <use href="#wave" transform="translate(0 24) skewY(-2)"/>
+      <use href="#wave" transform="translate(0 36) skewY(-3)"/>
+      <use href="#wave" transform="translate(0 48) skewY(-4)"/>
+    </g>
+  </defs>
+  <g stroke="url(#ink)" stroke-width="1">
+    <use href="#lines" transform="translate(0 -120) skewY(10)" opacity=".48"/>
+    <use href="#lines" transform="translate(0 -60) skewY(5)" opacity=".7"/>
+    <use href="#lines"/>
+    <use href="#lines" transform="translate(0 60) skewY(-5)" opacity=".7"/>
+    <use href="#lines" transform="translate(0 120) skewY(-10)" opacity=".45"/>
+  </g>
+  <circle cx="400" cy="280" r="201" stroke="#9de1ed" stroke-opacity=".6"/>
+  <circle cx="400" cy="280" r="221" stroke="#94c7ff" stroke-opacity=".4" stroke-dasharray="2 6"/>
+  <path d="M228 176a201 201 0 0 1 139-94M573 382a201 201 0 0 1-113 90" stroke="#8beadc" stroke-width="3"/>
+</svg>

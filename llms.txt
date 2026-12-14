@@ -1,12 +1,13 @@
 # Balamurugan Balakreshnan
 
-> Balamurugan (Bala) Balakreshnan works in Developer Relations at NVIDIA. This is his personal portfolio of experiments in AI agents, model efficiency and manufacturing, with books, talks and public code.
+> Balamurugan (Bala) Balakreshnan is an enterprise AI leader, architect, author and international keynote speaker. He works in Developer Relations at NVIDIA, advising cloud providers on AI infrastructure. He previously served as Chief AI Officer for professional services and Chief Architect.
 
-## Experiments
+## Leadership and advisory work
 
-- [Training a cricket scorebook agent with NeMo RL](https://balakreshnan.github.io/projects/cricket-agent.html): On 600 T20 cricket tasks with four attempts each, Nemotron’s answer accuracy rose from 93.04% to 99.71%. GPU energy per correct answer fell from 67.58 to 26.16 mWh. [Measurements, method and limits](https://balakreshnan.github.io/projects/cricket-agent.json)
-- [Inspecting a vial filling line with Cosmos 3 and TAO](https://balakreshnan.github.io/projects/vial-inspection.html): Across 300 synthetic inspection questions, Cosmos3-Nano scored 96.7% overall. Accuracy fell to 88.3% when the model had to list defects. Overfilled vials with clear liquid were especially difficult. [Measurements, method and limits](https://balakreshnan.github.io/projects/vial-inspection.json)
-- [Fine-tuning Qwen4 for shorter, more accurate answers](https://balakreshnan.github.io/projects/qwen-fine-tuning.html): On 600 cricket questions, Qwen4’s average output fell from 524 to 437 tokens per answer. Accuracy rose from 96.96% to 98.88%, while GPU energy per answer fell by 24.4%. [Measurements, method and limits](https://balakreshnan.github.io/projects/qwen-fine-tuning.json)
+- [Leadership approach](https://balakreshnan.github.io/#leadership): Choosing AI investments, managing risk and developing teams.
+- [Enterprise programs](https://balakreshnan.github.io/#impact): AI centers of excellence, manufacturing quality and real-time operations across more than 10,000 retail sites.
+- [Career timeline](https://balakreshnan.github.io/experience.html#growth): 28+ years in technology, starting as a software engineer at KG Denim Enterprise Telesys (TexWorld) in May 1998. Bala has led hundreds of AI initiatives. The $1B+ figure represents the value of deals influenced during professional services work. It does not represent booked revenue.
+- [Advisory roles and teaching](https://balakreshnan.github.io/#about): Industry advisory boards at UW–Milwaukee’s Connected Systems Institute and Purdue University, plus teaching AI for Business at UW–Milwaukee.
 
 ## Profile and publications
 
@@ -17,6 +18,12 @@
 - [Speaking](https://balakreshnan.github.io/#speaking): Topics, speaker biography, photographs and invitations.
 - [Latest work](https://balakreshnan.github.io/#insights): Writing, videos, podcast episodes, open models, datasets and repositories.
 - [RSS feed](https://balakreshnan.github.io/feed.xml): Public updates with dates and original links.
+
+## Experiments
+
+- [Training a cricket scorebook agent with NeMo RL](https://balakreshnan.github.io/projects/cricket-agent.html): On 600 T20 cricket tasks with four attempts each, Nemotron’s answer accuracy rose from 93.04% to 99.71%. GPU energy per correct answer fell from 67.58 to 26.16 mWh. [Measurements, method and limits](https://balakreshnan.github.io/projects/cricket-agent.json)
+- [Inspecting a vial filling line with Cosmos 3 and TAO](https://balakreshnan.github.io/projects/vial-inspection.html): Across 300 synthetic inspection questions, Cosmos3-Nano scored 96.7% overall. Accuracy fell to 88.3% when the model had to list defects. Overfilled vials with clear liquid were especially difficult. [Measurements, method and limits](https://balakreshnan.github.io/projects/vial-inspection.json)
+- [Fine-tuning Qwen4 for shorter, more accurate answers](https://balakreshnan.github.io/projects/qwen-fine-tuning.html): On 600 cricket questions, Qwen4’s average output fell from 524 to 437 tokens per answer. Accuracy rose from 96.96% to 98.88%, while GPU energy per answer fell by 24.4%. [Measurements, method and limits](https://balakreshnan.github.io/projects/qwen-fine-tuning.json)
 
 ## Optional
 
