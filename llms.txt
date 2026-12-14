@@ -12,7 +12,7 @@
 ## Enterprise AI in practice
 
 - [AI Factory architecture](https://balakreshnan.github.io/#ai-factory): Current work at NVIDIA with cloud service providers delivering production-ready AI workloads.
-- [Large-scale training and fine-tuning](https://balakreshnan.github.io/#large-scale-training): Distributed training for cloud providers. In a [previous Chief Architect role](https://balakreshnan.github.io/experience.html#chief-architect), Bala designed fine-tuning and serving pipelines for models with 400B+ parameters on H100 and H200 GPU clusters.
+- [Large-scale training and fine-tuning](https://balakreshnan.github.io/#large-scale-training): Bala works with cloud service providers to train and fine-tune small, midsize and large models on NVIDIA Grace Blackwell (GB) and Vera Rubin (VR) systems. In a [previous Chief Architect role](https://balakreshnan.github.io/experience.html#chief-architect), he designed pipelines for distributed fine-tuning and model serving on NVIDIA GPUs.
 - [Large-scale inference](https://balakreshnan.github.io/#inference): At NVIDIA, Bala uses NVIDIA Dynamo, SGLang, vLLM and Triton for reinforcement learning (RL) rollouts and consumer applications.
 - [Kernel and hardware performance](https://balakreshnan.github.io/#hardware-performance): His [current NVIDIA role](https://balakreshnan.github.io/experience.html#nvidia) includes writing and optimizing training and inference kernels, tuning the KV cache and applying compression. He works on performance across GPUs, NVIDIA Grace and Vera CPUs, LPUs and other hardware.
 - [Enterprise agentic AI](https://balakreshnan.github.io/#agentic-ai): Microsoft Foundry, tool orchestration and evaluation.
