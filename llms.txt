@@ -1,13 +1,23 @@
 # Balamurugan Balakreshnan
 
-> Balamurugan (Bala) Balakreshnan is an enterprise AI leader, architect, author and international keynote speaker. He works in Developer Relations at NVIDIA, advising cloud providers on AI infrastructure. He previously served as Chief AI Officer for professional services and Chief Architect.
+> Balamurugan (Bala) Balakreshnan is an enterprise AI leader, architect, author and international keynote speaker. In Developer Relations at NVIDIA, he works with cloud service providers and hyperscalers to build AI Factories and deliver production-ready workloads for large-scale training, fine-tuning and inference. He previously served as Chief AI Officer for professional services and Chief Architect.
 
 ## Leadership and advisory work
 
 - [Leadership approach](https://balakreshnan.github.io/#leadership): Choosing AI investments, managing risk and developing teams.
-- [Enterprise programs](https://balakreshnan.github.io/#impact): AI centers of excellence, manufacturing quality and real-time operations across more than 10,000 retail sites.
+- [Business impact](https://balakreshnan.github.io/#business-impact): Professional services proposals and real-time operations across more than 10,000 retail sites.
 - [Career timeline](https://balakreshnan.github.io/experience.html#growth): 28+ years in technology, starting as a software engineer at KG Denim Enterprise Telesys (TexWorld) in May 1998. Bala has led hundreds of AI initiatives. The $1B+ figure represents the value of deals influenced during professional services work. It does not represent booked revenue.
 - [Advisory roles and teaching](https://balakreshnan.github.io/#about): Industry advisory boards at UW–Milwaukee’s Connected Systems Institute and Purdue University, plus teaching AI for Business at UW–Milwaukee.
+
+## Enterprise AI in practice
+
+- [AI Factory architecture](https://balakreshnan.github.io/#ai-factory): Current work at NVIDIA with cloud service providers delivering production-ready AI workloads.
+- [Large-scale training and fine-tuning](https://balakreshnan.github.io/#large-scale-training): Distributed training for cloud providers. In a [previous Chief Architect role](https://balakreshnan.github.io/experience.html#chief-architect), Bala designed fine-tuning and serving pipelines for models with 400B+ parameters on H100 and H200 GPU clusters.
+- [Large-scale inference](https://balakreshnan.github.io/#inference): At NVIDIA, Bala uses NVIDIA Dynamo, SGLang, vLLM and Triton for reinforcement learning (RL) rollouts and consumer applications.
+- [Kernel and hardware performance](https://balakreshnan.github.io/#hardware-performance): His [current NVIDIA role](https://balakreshnan.github.io/experience.html#nvidia) includes writing and optimizing training and inference kernels, tuning the KV cache and applying compression. He works on performance across GPUs, NVIDIA Grace and Vera CPUs, LPUs and other hardware.
+- [Enterprise agentic AI](https://balakreshnan.github.io/#agentic-ai): Microsoft Foundry, tool orchestration and evaluation.
+- [AI strategy and governance](https://balakreshnan.github.io/#ai-governance): AI centers of excellence, risk reviews and measuring business value.
+- [Physical AI and manufacturing](https://balakreshnan.github.io/#physical-ai): Digital twins, robotics and visual inspection.
 
 ## Profile and publications
 

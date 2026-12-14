@@ -6,7 +6,7 @@
 	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
 	<title>Experience | Balamurugan Balakreshnan — Developer Relations at NVIDIA</title>
-	<meta name="description" content="Explore Bala Balakreshnan’s 28+ years in technology, from his first software engineering role in May 1998 to enterprise AI leadership and Developer Relations at NVIDIA." />
+	<meta name="description" content="Explore Bala Balakreshnan’s 28+ years in technology and his AI Factory work at NVIDIA, from large-scale training and inference to kernel optimization." />
 	<meta name="keywords" content="Balamurugan Balakreshnan experience, Bala Balakreshnan resume, NVIDIA Developer Relations, AI Factories, accelerated computing, hyperscalers, enterprise AI, Generative AI, Agentic AI, NVIDIA AI Enterprise, NVIDIA NeMo, NVIDIA NIM, CUDA-X, TensorRT-LLM, cloud platforms, developer enablement" />
 	<meta name="author" content="Balamurugan Balakreshnan" />
 	<meta name="robots" content="index, follow, max-image-preview:large" />
@@ -15,13 +15,13 @@
 
 	<meta property="og:type" content="profile" />
 	<meta property="og:title" content="Experience | Balamurugan Balakreshnan" />
-	<meta property="og:description" content="Explore Bala Balakreshnan’s 28+ years in technology, from his first software engineering role in May 1998 to enterprise AI leadership and Developer Relations at NVIDIA." />
+	<meta property="og:description" content="Explore Bala Balakreshnan’s 28+ years in technology and his AI Factory work at NVIDIA, from large-scale training and inference to kernel optimization." />
 	<meta property="og:url" content="https://balakreshnan.github.io/experience.html" />
 	<meta property="og:image" content="https://balakreshnan.github.io/images/bala-portrait.jpg" />
 
 	<meta name="twitter:card" content="summary" />
 	<meta name="twitter:title" content="Experience | Balamurugan Balakreshnan" />
-	<meta name="twitter:description" content="Explore Bala Balakreshnan’s 28+ years in technology, from his first software engineering role in May 1998 to enterprise AI leadership and Developer Relations at NVIDIA." />
+	<meta name="twitter:description" content="Explore Bala Balakreshnan’s 28+ years in technology and his AI Factory work at NVIDIA, from large-scale training and inference to kernel optimization." />
 	<meta name="twitter:image" content="https://balakreshnan.github.io/images/bala-portrait.jpg" />
 
 	<link rel="icon" type="image/svg+xml" href="images/bala-mark.svg" />
@@ -38,7 +38,7 @@
 		"name": "Balamurugan Balakreshnan",
 		"url": "https://balakreshnan.github.io/experience.html",
 		"jobTitle": "Developer Relations",
-		"description": "Bala Balakreshnan is an enterprise AI leader, architect, author and international keynote speaker with 28+ years in technology. He began his career as a software engineer in May 1998.",
+		"description": "Bala Balakreshnan is an enterprise AI leader, architect, author and international keynote speaker with 28+ years in technology. He began his career as a software engineer in May 1998. At NVIDIA, he works with cloud service providers to build AI Factories and deliver production-ready workloads for large-scale training and inference.",
 		"worksFor": {
 			"@type": "Organization",
 			"name": "NVIDIA",
@@ -47,7 +47,7 @@
 		"hasOccupation": {
 			"@type": "Occupation",
 			"name": "Developer Relations",
-			"skills": "AI Factories, Accelerated Computing, Enterprise AI, Generative AI, Agentic AI, NVIDIA AI Enterprise, NVIDIA NeMo, NVIDIA NIM, CUDA-X, TensorRT-LLM, Hyperscale Cloud Platforms, Developer Enablement, Technical Strategy"
+			"skills": "AI Factory architecture, Large-scale distributed training, Inference optimization, NVIDIA Dynamo, SGLang, vLLM, Triton, Kernel optimization, KV caching, Compression, Accelerated Computing, Enterprise AI, Generative AI, Agentic AI, NVIDIA AI Enterprise, NVIDIA NeMo, NVIDIA NIM, CUDA-X, TensorRT-LLM, Hyperscale Cloud Platforms, Developer Enablement, Technical Strategy"
 		}
 	}
 	</script>
@@ -224,14 +224,18 @@
 		footer a { color: var(--c-text-soft); }
 
 		/* RESPONSIVE */
-		@media (max-width: 900px) {
+		@media (max-width: 1130px) {
 			.nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; flex-direction: column; padding: 1rem 1.5rem; gap: .5rem; border-bottom: 1px solid var(--c-border); }
 			.nav-links.open { display: flex; }
 			.nav-links a { padding: .5rem 0; }
 			.menu-toggle { display: block; }
+		}
+		@media (max-width: 900px) {
 			.grid.cols-3, .grid.cols-2 { grid-template-columns: 1fr; }
 		}
 		@media (max-width: 560px) {
+			.nav-inner { padding-inline: 1rem; }
+			.brand { font-size: .9rem; line-height: 1.2; gap: .45rem; }
 			.contact-card { padding: 2rem 1.25rem; }
 			section { padding: 3rem 0; }
 			.impact-table th, .impact-table td { padding: .65rem .6rem; font-size: .85rem; }
@@ -327,7 +331,7 @@
 			<button class="menu-toggle" aria-label="Toggle menu" onclick="document.getElementById('navLinks').classList.toggle('open')"><i class="fa-solid fa-bars"></i></button>
 			<nav class="nav-links" id="navLinks">
 				<a href="index.html#about">About</a>
-				<a href="index.html#expertise">Expertise</a>
+				<a href="index.html#impact">Enterprise AI</a>
 				<a href="index.html#books">Books</a>
 				<a href="index.html#achievements">Achievements</a>
 				<a href="index.html#speaking">Speaking</a>
@@ -342,9 +346,9 @@
 	<section class="page-hero">
 		<div class="container">
 			<span class="eyebrow"><i class="fa-solid fa-briefcase"></i> Professional Experience</span>
-			<h1>Developer Relations @ NVIDIA: <span class="grad">building the future of enterprise AI</span></h1>
+			<h1><span class="grad">AI Factories at cloud scale</span><br/><span>Developer Relations at NVIDIA</span></h1>
 			<p class="lead">
-				Helping hyperscale cloud providers, strategic customers, partners, and engineering teams build AI Factories with accelerated computing across enterprise AI, Generative AI, Agentic AI, and cloud platforms.
+				I work with cloud service providers to deliver production-ready AI workloads for large-scale training, fine-tuning and inference on NVIDIA accelerated computing platforms.
 			</p>
 			<div class="cta-row">
 				<a href="#timeline" class="btn btn-primary"><i class="fa-solid fa-timeline"></i> View Timeline</a>
@@ -370,27 +374,23 @@
 			<p class="section-subtitle">My career began in May 1998 as a software engineer. I went on to lead engineering teams, advise executives on AI strategy and work with cloud providers at NVIDIA.</p>
 
 			<div class="timeline">
-				<div class="tl-item">
+				<div class="tl-item" id="nvidia">
 					<span class="tl-period">Present</span>
 					<h3 class="tl-role">Developer Relations</h3>
-					<p class="tl-org">NVIDIA · Hyperscalers, Strategic Customers &amp; Partner Ecosystems</p>
-					<p>I help shape the future of enterprise AI by working with hyperscale cloud providers, strategic customers, and engineering teams to accelerate the adoption of NVIDIA's AI platform and accelerated computing technologies. As a trusted technical advisor, I connect product innovation with customer needs to enable the next generation of AI Factories, Agentic AI, Generative AI, and enterprise-scale AI solutions.</p>
+					<p class="tl-org">NVIDIA · Cloud service providers and hyperscalers</p>
+					<p>I work with cloud service providers to design and implement AI Factories. Together we deliver production-ready workloads for large-scale distributed training, fine-tuning and inference.</p>
 					<ul style="padding-left:1.1rem; margin:.4rem 0 0; color:var(--c-text-soft); font-size:.93rem;">
-						<li>Drive strategic technical engagement with <strong>hyperscalers and ecosystem partners</strong>.</li>
-						<li>Accelerate adoption of <strong>NVIDIA AI Enterprise, NeMo, NIM microservices, CUDA-X, TensorRT-LLM</strong>, and accelerated computing technologies.</li>
-						<li>Enable <strong>AI Factory architectures</strong> for large-scale training, fine-tuning, inference, and AI agents.</li>
-						<li>Deliver executive briefings, technical strategy sessions, workshops, and <strong>developer enablement</strong> programs.</li>
-						<li>Bring customer and partner feedback to engineering and product teams to help <strong>influence product direction</strong>.</li>
-						<li>Develop technical thought leadership through reference architectures, demos, technical content, and <strong>open-source engagement</strong>.</li>
-						<li>Help customers design <strong>secure, scalable, production-ready AI platforms</strong>.</li>
-						<li>Empower developers and partners to build transformative AI applications with NVIDIA technologies.</li>
+						<li>I implement <strong>large-scale inference</strong> with NVIDIA Dynamo, SGLang, vLLM and Triton. These systems generate rollouts for reinforcement learning (RL) and serve consumer applications.</li>
+						<li>I write and optimize <strong>training and inference kernels</strong>, tune the key-value (KV) cache and apply compression. I work on performance across GPUs, NVIDIA Grace and Vera CPUs, LPUs and other hardware.</li>
+						<li>I build reference architectures and demos with cloud engineers and lead technical workshops. I help teams adopt NVIDIA AI Enterprise, NeMo, NIM, CUDA-X and TensorRT-LLM.</li>
+						<li>I advise technical leaders on production deployments and bring feedback from customers, developers and partners to NVIDIA engineering and product teams.</li>
 					</ul>
 					<div class="tl-tags">
-						<span>AI Factories</span><span>NVIDIA AI Enterprise</span><span>NeMo</span><span>NIM</span><span>CUDA-X</span><span>TensorRT-LLM</span><span>Agentic AI</span><span>Developer Enablement</span>
+						<span>AI Factories</span><span>Distributed Training</span><span>Inference</span><span>RL Rollouts</span><span>Kernel Optimization</span><span>KV Cache</span><span>Compression</span>
 					</div>
 				</div>
 
-				<div class="tl-item">
+				<div class="tl-item" id="chief-architect">
 					<span class="tl-period">Previous Role</span>
 					<h3 class="tl-role">Chief AI Officer (ProServ) &amp; Chief Architect</h3>
 					<p class="tl-org">Global Professional Services · Enterprise &amp; Public Sector</p>
@@ -480,7 +480,7 @@
 				<div class="card">
 					<div class="icon-box"><i class="fa-solid fa-industry"></i></div>
 					<h3>AI Factory Architectures</h3>
-					<p>Large-scale training, fine-tuning, inference, and AI-agent platforms built for secure, reliable production operations.</p>
+					<p>I work with cloud service providers to design platforms for large-scale training, fine-tuning and inference.</p>
 				</div>
 				<div class="card">
 					<div class="icon-box"><i class="fa-solid fa-code"></i></div>
@@ -494,13 +494,13 @@
 				</div>
 				<div class="card">
 					<div class="icon-box"><i class="fa-solid fa-microchip"></i></div>
-					<h3>Accelerated AI Platform</h3>
-					<p>NVIDIA AI Enterprise, NeMo, NIM microservices, CUDA-X, TensorRT-LLM, and accelerated computing technologies.</p>
+					<h3>Kernel &amp; Hardware Performance</h3>
+					<p>I optimize training and inference kernels, KV caching and compression across GPUs, Grace and Vera CPUs, LPUs and other hardware.</p>
 				</div>
 				<div class="card">
 					<div class="icon-box"><i class="fa-solid fa-cloud"></i></div>
-					<h3>Strategic Technical Engagement</h3>
-					<p>Trusted-advisor engagement with hyperscalers, strategic customers, ecosystem partners, and engineering teams.</p>
+					<h3>Large-Scale Inference</h3>
+					<p>I use NVIDIA Dynamo, SGLang, vLLM and Triton for RL rollouts and consumer applications.</p>
 				</div>
 				<div class="card">
 					<div class="icon-box"><i class="fa-solid fa-arrows-rotate"></i></div>
@@ -531,7 +531,7 @@
 		<div class="container">
 			<span class="eyebrow-line">Growth Timeline</span>
 			<h2 class="section-title">My career in technology since 1998</h2>
-			<p class="section-subtitle">I started by building websites and managing networks. Today I advise cloud providers on the infrastructure behind enterprise AI.</p>
+			<p class="section-subtitle">I started by building websites and managing networks. Today I help cloud service providers deliver production-ready workloads for large-scale training and inference.</p>
 			<div class="growth-legend">
 				<span class="key"><span class="swatch career"></span> My career</span>
 				<span class="key"><span class="swatch tech"></span> Technology era</span>
@@ -659,18 +659,18 @@
 					<div class="growth-card career">
 						<span class="label"><i class="fa-solid fa-user-tie"></i> Career</span>
 						<h4>Developer Relations @ NVIDIA</h4>
-						<p>Work with hyperscalers, strategic customers, partners, and engineering teams to accelerate adoption of NVIDIA's AI platform and help move enterprise AI from experimentation to production at scale.</p>
+						<p>I build AI Factories with cloud service providers and help their teams deliver large-scale training and inference workloads in production.</p>
 						<ul>
-							<li>AI Factory architectures at cloud scale</li>
-							<li>Developer and partner enablement</li>
-							<li>NVIDIA AI Enterprise, NeMo, NIM, CUDA-X &amp; TensorRT-LLM</li>
+							<li>Inference for RL rollouts and consumer applications</li>
+							<li>Training and inference kernels, KV cache optimization and compression</li>
+							<li>Reference implementations and workshops for cloud engineers</li>
 						</ul>
 					</div>
 					<div class="growth-era"><div class="badge"><strong>Now</strong><span>AI Factories</span></div></div>
 					<div class="growth-card tech">
 						<span class="label"><i class="fa-solid fa-microchip"></i> Tech Era</span>
 						<h4>AI Factories &amp; accelerated computing</h4>
-						<p>Enterprise AI platforms converge training, fine-tuning, optimized inference, AI agents, and cloud-scale operations into secure, production-ready AI Factories.</p>
+						<p>Cloud teams run distributed training, fine-tuning and inference on shared infrastructure. They balance throughput and latency against the cost of serving each request.</p>
 					</div>
 				</div>
 			</div>

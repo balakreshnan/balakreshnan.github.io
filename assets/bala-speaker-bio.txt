@@ -3,13 +3,15 @@ Developer Relations at NVIDIA
 
 Short introduction
 
-Bala Balakreshnan is an enterprise AI leader and architect with 28+ years in technology. He has co-authored three books on AI and machine learning. At NVIDIA, he advises cloud providers on AI infrastructure. A former Chief AI Officer for professional services and Chief Architect, Bala speaks about how leaders can choose AI investments, develop teams and evaluate results.
+Bala Balakreshnan is an enterprise AI leader and architect with 28+ years in technology. He has co-authored three books on AI and machine learning. At NVIDIA, he works with cloud service providers to build AI Factories and deliver production-ready workloads for large-scale training, fine-tuning and inference. A former Chief AI Officer for professional services and Chief Architect, Bala speaks about how leaders can choose AI investments, develop teams and evaluate results.
 
 Full biography
 
-Balamurugan Balakreshnan brings nearly three decades of technology leadership and innovation to his work in Developer Relations at NVIDIA. He began his career as a software engineer in May 1998 and went on to lead hundreds of AI initiatives. Today he helps cloud providers design AI factories for training and inference.
+Balamurugan Balakreshnan brings nearly three decades of technology leadership and innovation to his work in Developer Relations at NVIDIA. He began his career as a software engineer in May 1998 and went on to lead hundreds of AI initiatives. Today he works with cloud service providers to build AI Factories and bring large-scale training and inference workloads into production.
 
-As Chief AI Officer for professional services and Chief Architect, Bala advised executives on AI strategy and helped enterprise and public sector organizations establish AI centers of excellence. He also led an Azure AI and machine learning practice. His architecture work includes factory inspection systems and real-time analytics platforms serving more than 10,000 retail sites.
+At NVIDIA, Bala implements inference for reinforcement learning rollouts and consumer applications with NVIDIA Dynamo, SGLang, vLLM and Triton. He writes and optimizes training and inference kernels and works on KV caching, compression and performance across GPUs, NVIDIA Grace and Vera CPUs, LPUs and other hardware.
+
+As Chief AI Officer for professional services and Chief Architect, Bala advised executives on AI strategy and helped enterprise and public sector organizations establish AI centers of excellence. In that role, he designed fine-tuning and serving pipelines for models with 400 billion or more parameters on NVIDIA H100 and H200 GPU clusters. He also led an Azure AI and machine learning practice. His architecture work includes factory inspection systems and real-time analytics platforms serving more than 10,000 retail sites.
 
 Bala draws on his own experiments when he speaks about AI. He has tested how agents read cricket scorebooks, measured the energy needed to answer a question and studied which defects vision models miss on a simulated inspection line.
 
@@ -17,9 +19,10 @@ Bala co-authored Agentic AI with Microsoft Foundry, Azure OpenAI Cookbook and Az
 
 Selected talk topics
 
+- How cloud service providers build AI Factories for large-scale training and inference
+- Optimizing inference for reinforcement learning rollouts and consumer applications
 - How executives can choose AI investments and measure value
 - Building an AI center of excellence
-- Designing AI factories for training and inference
 - Evaluating AI agents with verifiable answers
 - What computer vision misses on the factory floor
 
