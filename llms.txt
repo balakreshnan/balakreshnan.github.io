@@ -12,7 +12,7 @@
 
 - [Portfolio](https://balakreshnan.github.io/): Biography, projects and verified profile links.
 - [Curriculum vitae](https://balakreshnan.github.io/cv/): Career, teaching, books and advisory roles.
-- [Research and publications](https://balakreshnan.github.io/#research): Inference survey, benchmarks and papers.
+- [Research and publications](https://balakreshnan.github.io/#research): Tool-use and GPU energy benchmarks, plus papers on manufacturing and computer vision.
 - [Books](https://balakreshnan.github.io/#books): Three co-authored books and companion resources.
 - [Speaking](https://balakreshnan.github.io/#speaking): Topics, speaker biography, photographs and invitations.
 - [Latest work](https://balakreshnan.github.io/#insights): Writing, videos, podcast episodes, open models, datasets and repositories.

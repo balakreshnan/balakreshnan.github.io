@@ -10,7 +10,6 @@
 |---|---|
 | Agentic AI evaluation & red teaming | LinkedIn: *Microsoft Foundry CI/CD for Agentic AI with Evaluations + Red Teaming*; Angelbeat: *AI-Powered Red Teaming* (PyRIT, ASR, Foundry Risk & Safety Evals) |
 | Multi-agent orchestration & protocols | *Agentic AI Technical Architecture E2E with Microsoft Foundry* (MAF); YouTube *Promethia Core Orchestration*, *Agents as Team*; 9-agent legacy-modernization project |
-| Model optimization & cost/inference engineering | GitHub: *LLM Inference Optimization & Scaling to High-Concurrency Serving* (FP8/FP4, vLLM PagedAttention, prefill/decode disaggregation, Mooncake, TensorRT-LLM, capacity planning) |
 | AI evaluation science | Eval frameworks in the *LLM Practice Playbook*; batch + real-time eval pipelines |
 | AI governance, safety & security | YouTube *Gen AI & Agentic AI Security and Responsible Use*; 2024 Angelbeat GenAI governance interview |
 | Data governance & lineage for AI | *Microsoft Fabric Data Agents using Databricks Unity Catalog* (governed Delta Lake, ontology layer, semantic models) |
@@ -29,7 +28,7 @@ Not "learn the tool" — you teach the tools. These are the rungs above your cur
 
 | Frontier area | Why it's actually a stretch for you | Concrete moves |
 |---|---|---|
-| **Original research contribution** | You masterfully *synthesize* SOTA (Mooncake, DeepSeek-V3, Splitwise). The next altitude is *producing* it — peer-reviewed, novel, citable. | Co-author a paper (NeurIPS/MLSys/arXiv) from your inference-scaling work; file patents on your agent/Foundry IP |
+| **Original research contribution** | Test a new idea and make the results reproducible. | Co-author a peer-reviewed paper and explore patents for your agent and Foundry work. |
 | **Novel post-training & reasoning research** | You apply DPO/GRPO; the frontier is inventing alignment / test-time-compute / RLVR methods | Run original experiments on reasoning-model training; publish reproducible results & benchmarks |
 | **Embodied / Physical AI at scale** | You've *started* (Cosmos Reason, Humanoid Fleet) — this is genuinely pre-mature even for experts | Deepen sim-to-real, fleet learning, world-model eval; partner with a robotics lab (UWM CSI) for a real deployment |
 | **AI hardware & silicon co-design** | You tune on H100/H200 and write kernels; going *below* the framework is a real stretch | Custom kernels/TensorRT deep dives; explore ASIC/neuromorphic/photonic + quantum-AI horizons |
@@ -66,11 +65,10 @@ Both are altitude moves, not skill gaps. That's a very different — and more ho
 ---
 
 ## ⚡ Quick Wins (this quarter)
-1. Convert the inference-scaling GitHub paper into an **arXiv submission or patent disclosure** — your research debut is one editing pass away.
-2. Pick **one P&L-adjacent responsibility** to own outright this fiscal year.
-3. Sponsor **2 people** toward promotion — turn "Mentor Gold" into an institutional pipeline.
-4. Apply to **one fiduciary board** or a board-readiness program.
-5. Choose **one named framework** from your CoE / agent work and campaign for industry adoption.
+1. Pick **one P&L-adjacent responsibility** to own outright this fiscal year.
+2. Sponsor **2 people** toward promotion — turn "Mentor Gold" into an institutional pipeline.
+3. Apply to **one fiduciary board** or a board-readiness program.
+4. Choose **one named framework** from your CoE / agent work and campaign for industry adoption.
 
 ---
 

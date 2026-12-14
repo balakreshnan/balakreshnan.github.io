@@ -98,8 +98,9 @@ nav a:hover {color:var(--blue)}
 .feed time {color:var(--body);grid-column:1/-1;font-size:.84rem;font-weight:500}
 .feed a:hover,.book:hover h3 {color:var(--blue)}
 .feed li a span:last-child {color:var(--blue)}
-.papers,.books {display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-.papers {margin:34px 0}
+.papers,.books {display:grid;gap:32px}
+.books {grid-template-columns:repeat(3,1fr)}
+.papers {grid-template-columns:repeat(2,1fr);margin:34px 0}
 .papers h3 {margin:12px 0}
 .papers p,.book p {font-size:.97rem}
 details {border-top:1px solid var(--rule)}
@@ -116,7 +117,7 @@ details p,.directory {margin-bottom:18px}
 .book h3 {font-size:1.24rem;margin:6px 0;letter-spacing:-.02em}
 .speaking,.about {display:grid;align-items:center;grid-template-columns: .82fr 1.18fr;gap:6%}
 .speaking {margin-bottom:34px}
-.speaking img {border-radius:18px;width:100%}
+.speaking img {border-radius:18px;width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 12%}
 .speaking h2,.about h2 {margin:9px 0 18px}
 .speaking p,.about p,.contact p {font-size:1.05rem}
 .about {grid-template-columns:1.2fr 1fr}
@@ -227,7 +228,7 @@ td:last-child {color:var(--blue);font-weight:650}
   .project-refs {align-items:flex-start;flex-direction:column}
   .book {flex-direction:row;align-items:center}
   .book img {width:29%;height:auto}
-  .speaking img {max-height:340px;object-fit:cover;object-position:50% 40%}
+  .speaking img {max-width:500px;justify-self:center}
   .about {gap:30px}
   .papers h3 {margin-block:8px}
   footer .wrap {padding-bottom:85px}
