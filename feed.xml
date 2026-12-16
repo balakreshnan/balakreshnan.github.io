@@ -6,6 +6,13 @@
     <description>AI articles, videos, models, datasets and public software updates by Balamurugan Balakreshnan.</description>
     <atom:link href="https://balakreshnan.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>YouTube · From AI Agents to Business Applications | Multi-Agent Architecture Explained</title>
+      <category>YouTube</category>
+      <link>https://www.youtube.com/watch?v=MRBsfYkVuXA</link>
+      <guid isPermaLink="false">https://www.youtube.com/watch?v=MRBsfYkVuXA#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Hugging Face · Qwen4 35B A3B Cricket Reasoning Rhea LoRA</title>
       <category>Hugging Face</category>
       <link>https://huggingface.co/Balab2021/Qwen4-35B-A3B-Cricket-Reasoning-Rhea-LoRA</link>
@@ -32,13 +39,6 @@
       <link>https://www.youtube.com/watch?v=voxhvQVWQRE</link>
       <guid isPermaLink="false">https://www.youtube.com/watch?v=voxhvQVWQRE#2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>YouTube · How AI Learns from Feedback 🧠 | Reinforcement Learning Engines Explained</title>
-      <category>YouTube</category>
-      <link>https://www.youtube.com/watch?v=ubq4VmOmnTw</link>
-      <guid isPermaLink="false">https://www.youtube.com/watch?v=ubq4VmOmnTw#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>GitHub · VRNemoCric</title>
