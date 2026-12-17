@@ -6,6 +6,27 @@
     <description>AI articles, videos, models, datasets and public software updates by Balamurugan Balakreshnan.</description>
     <atom:link href="https://balakreshnan.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Substack · Designing multi-agent workflows around human decisions</title>
+      <category>Substack</category>
+      <link>https://balamuruganbalakreshnan.substack.com/p/designing-multi-agent-workflows-around</link>
+      <guid isPermaLink="false">https://balamuruganbalakreshnan.substack.com/p/designing-multi-agent-workflows-around#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Substack · Building Self-Improving AI Agents: Inside the NVIDIA NeMo End-to-End Architecture</title>
+      <category>Substack</category>
+      <link>https://balamuruganbalakreshnan.substack.com/p/building-self-improving-ai-agents</link>
+      <guid isPermaLink="false">https://balamuruganbalakreshnan.substack.com/p/building-self-improving-ai-agents#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Substack · The Next Leap in Artificial Intelligence: From Human-Tuned Models to Autonomous Self-Evolving Systems</title>
+      <category>Substack</category>
+      <link>https://balamuruganbalakreshnan.substack.com/p/the-next-leap-in-artificial-intelligence</link>
+      <guid isPermaLink="false">https://balamuruganbalakreshnan.substack.com/p/the-next-leap-in-artificial-intelligence#2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>YouTube · From AI Agents to Business Applications | Multi-Agent Architecture Explained</title>
       <category>YouTube</category>
       <link>https://www.youtube.com/watch?v=MRBsfYkVuXA</link>
@@ -69,13 +90,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Substack · SI Core vs. Applied SI: The Blueprint for the Super Intelligence Economy</title>
-      <category>Substack</category>
-      <link>https://balamuruganbalakreshnan.substack.com/p/si-core-vs-applied-si-the-blueprint</link>
-      <guid isPermaLink="false">https://balamuruganbalakreshnan.substack.com/p/si-core-vs-applied-si-the-blueprint#2026-10-14</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>GitHub · ConstRFP</title>
       <category>GitHub</category>
       <link>https://github.com/balakreshnan/ConstRFP</link>
@@ -118,13 +132,6 @@
       <pubDate>Sat, 08 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Substack · Intelligence with AI Factory - Enterprise AI</title>
-      <category>Substack</category>
-      <link>https://balamuruganbalakreshnan.substack.com/p/intelligence-with-ai-factory-enterprise</link>
-      <guid isPermaLink="false">https://balamuruganbalakreshnan.substack.com/p/intelligence-with-ai-factory-enterprise#2026-08-06</guid>
-      <pubDate>Thu, 06 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Think Tank AI · Cultivating AI Excellence: The Accenture Center of Excellence Framework</title>
       <category>Think Tank AI</category>
       <link>https://www.youtube.com/watch?v=cE5ZE_0o5Xw</link>
@@ -144,13 +151,6 @@
       <link>https://www.youtube.com/watch?v=CUQDQ6KP11M</link>
       <guid isPermaLink="false">https://www.youtube.com/watch?v=CUQDQ6KP11M#2026-02-15</guid>
       <pubDate>Sun, 15 Feb 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Substack · Microsoft Foundry Agent CI/CD - Agentic AI Ops</title>
-      <category>Substack</category>
-      <link>https://balamuruganbalakreshnan.substack.com/p/microsoft-foundry-agent-cicd-agentic</link>
-      <guid isPermaLink="false">https://balamuruganbalakreshnan.substack.com/p/microsoft-foundry-agent-cicd-agentic#2025-11-24</guid>
-      <pubDate>Mon, 24 Nov 2025 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
