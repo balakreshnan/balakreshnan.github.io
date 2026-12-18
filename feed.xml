@@ -6,6 +6,27 @@
     <description>AI articles, videos, models, datasets and public software updates by Balamurugan Balakreshnan.</description>
     <atom:link href="https://balakreshnan.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>YouTube · How AI Writes: Autoregressive vs. Diffusion vs. Block Diffusion in 4 Minutes</title>
+      <category>YouTube</category>
+      <link>https://www.youtube.com/watch?v=aqCZk2cO14Y</link>
+      <guid isPermaLink="false">https://www.youtube.com/watch?v=aqCZk2cO14Y#2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>YouTube · How NVIDIA GPU Tools Fit Together: From AI Training to Inference | CUDA Explained</title>
+      <category>YouTube</category>
+      <link>https://www.youtube.com/watch?v=rldZ_Q9ej1I</link>
+      <guid isPermaLink="false">https://www.youtube.com/watch?v=rldZ_Q9ej1I#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>YouTube · NVIDIA GPU Tools Explained: What to Use, When &amp; Why | CUDA, cuTile, CuTe &amp; More</title>
+      <category>YouTube</category>
+      <link>https://www.youtube.com/watch?v=9gxst0ggBz4</link>
+      <guid isPermaLink="false">https://www.youtube.com/watch?v=9gxst0ggBz4#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Substack · Designing multi-agent workflows around human decisions</title>
       <category>Substack</category>
       <link>https://balamuruganbalakreshnan.substack.com/p/designing-multi-agent-workflows-around</link>
@@ -27,13 +48,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>YouTube · From AI Agents to Business Applications | Multi-Agent Architecture Explained</title>
-      <category>YouTube</category>
-      <link>https://www.youtube.com/watch?v=MRBsfYkVuXA</link>
-      <guid isPermaLink="false">https://www.youtube.com/watch?v=MRBsfYkVuXA#2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Hugging Face · Qwen4 35B A3B Cricket Reasoning Rhea LoRA</title>
       <category>Hugging Face</category>
       <link>https://huggingface.co/Balab2021/Qwen4-35B-A3B-Cricket-Reasoning-Rhea-LoRA</link>
@@ -46,20 +60,6 @@
       <link>https://github.com/balakreshnan/finetuningqwensweep</link>
       <guid isPermaLink="false">https://github.com/balakreshnan/finetuningqwensweep#2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>YouTube · 🤯 Can AI Improve Itself? Recursive Self-Improvement (RSI) Explained!</title>
-      <category>YouTube</category>
-      <link>https://www.youtube.com/watch?v=VgXgIMYxkec</link>
-      <guid isPermaLink="false">https://www.youtube.com/watch?v=VgXgIMYxkec#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>YouTube · 🚀 AI That Improves Itself? Traditional AI vs RSI vs ARSI Explained!</title>
-      <category>YouTube</category>
-      <link>https://www.youtube.com/watch?v=voxhvQVWQRE</link>
-      <guid isPermaLink="false">https://www.youtube.com/watch?v=voxhvQVWQRE#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>GitHub · VRNemoCric</title>
